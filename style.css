@@ -15,10 +15,9 @@ body {
   -webkit-text-fill-color: transparent;
 
   span {
-  display: block;
+    display: block;
+  }
 }
-}
-
 
 @keyframes zoom {
   50% {
