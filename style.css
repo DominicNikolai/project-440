@@ -13,11 +13,12 @@ body {
   background-size: cover;
   background-clip: text;
   -webkit-text-fill-color: transparent;
-}
 
-.clipped span {
+  span {
   display: block;
 }
+}
+
 
 @keyframes zoom {
   50% {
