@@ -1,0 +1,26 @@
+body {
+  text-align: center;
+  background-color: #000;
+  font-size: clamp(2rem, 25vw, 15rem);
+  font-family: sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  height: 150vh;
+}
+
+.clipped {
+  background: url(assets/bg.avif) fixed center center no-repeat;
+  background-size: cover;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.clipped span {
+  display: block;
+}
+
+@keyframes zoom {
+  50% {
+    transform: scale(1.1);
+  }
+}
